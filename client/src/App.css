@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body::-webkit-scrollbar {
+  display: none; /* Hide scrollbar width */
+}
+.limp {
+  overflow-y: scroll;
+}
+
+.limp::-webkit-scrollbar {
+  width: 6px; /* Customize scrollbar width */
+  display: none; /* Hide the scrollbar */
+}
+
+.limp::-webkit-scrollbar-track {
+  background-color: transparent; /* Customize the track appearance */
+  border-radius: 10px;
+}
+
+.limp::-webkit-scrollbar-thumb {
+  background-color: rgba(82, 78, 78, 0.183); /* Customize thumb color */
+  border-radius: 10px;
+}
+.chat-body::-webkit-scrollbar{
+  scroll-behavior: smooth;
+
+  width:6px;
+
+}
+.chat-body::-webkit-scrollbar-track{
+  scroll-behavior: smooth;
+
+  border-radius:10px;
+  background-color:transparent;
+}
+.chat-body::-webkit-scrollbar-thumb{
+  border-radius:10px;
+  background-color:rgba(82, 78, 78, 0.183);
+  scroll-behavior: smooth;
+
+
+}
+.scrollbar-hide {
+  scrollbar-width: none; /* Hides scrollbar in Firefox */
+  -ms-overflow-style: none; /* Hides scrollbar in Internet Explorer and Edge */
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Hides scrollbar in Chrome, Safari, and newer Edge */
+}
