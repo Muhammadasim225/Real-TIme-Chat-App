@@ -191,4 +191,4 @@ This project is licensed under the **MIT License**.
 
 - Portfolio: https://portfolioweb-app-chi.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/muhammad-asim-764a8a273/
-- GitHub: https://github.com/Muhammadasim225/MuhammadAsim
+- GitHub: https://github.com/Muhammadasim225
